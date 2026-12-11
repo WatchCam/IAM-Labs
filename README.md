@@ -15,7 +15,7 @@ Hands-on IAM labs focused on identity lifecycle operations, access control, auth
 
 ## IAM focus
 
-I am building practical experience for **Junior IAM Analyst, Access Management, Identity Operations, and Provisioning** roles. These projects demonstrate how I approach identity requests, least-privilege access, authentication controls, lifecycle events, troubleshooting, and audit evidence.
+I am building practical experience for ** IAM Analyst, Access Management, Identity Operations, and Provisioning** roles. These projects demonstrate how I approach identity requests, least-privilege access, authentication controls, lifecycle events, troubleshooting, and audit evidence.
 
 ### Core technologies
 
