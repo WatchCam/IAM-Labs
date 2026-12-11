@@ -7,7 +7,7 @@
 Hands-on IAM labs focused on identity lifecycle operations, access control, authentication security, and automation.
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/camron-brown41803)
-[![Portfolio](https://img.shields.io/badge/Focus-IAM_Analyst-1F6FEB?style=for-the-badge&logo=shield&logoColor=white)](#featured-projects)
+[![Portfolio](https://img.shields.io/badge/Focus-IAM_Analyst_%26_Engineering-1F6FEB?style=for-the-badge&logo=shield&logoColor=white)](#featured-projects)
 
 </div>
 
@@ -15,7 +15,7 @@ Hands-on IAM labs focused on identity lifecycle operations, access control, auth
 
 ## IAM focus
 
-I am building practical experience for **IAM Analyst, Access Management, Identity Operations, and Provisioning** roles. These projects demonstrate how I approach identity requests, least-privilege access, authentication controls, lifecycle events, troubleshooting, and audit evidence.
+I am building practical experience for **IAM Analyst, IAM Engineer, Access Management, Identity Operations, and Provisioning** roles. These projects demonstrate how I approach identity requests, least-privilege access, authentication controls, lifecycle events, troubleshooting, and audit evidence.
 
 ### Core technologies
 
